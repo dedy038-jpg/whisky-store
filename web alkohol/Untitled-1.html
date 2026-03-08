@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Luxury Whisky Beach Club</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+/* ===== BACKGROUND ===== */
+
+body{
+color:white;
+background:#0a0a0f;
+overflow-x:hidden;
+}
+
+/* HERO */
+
+.hero{
+height:70vh;
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1514933651103-005eec06c04b");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:20px 50px;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+z-index:10;
+}
+
+nav h2{
+color:#ffd700;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+nav a:hover{
+color:#ffd700;
+}
+
+/* HERO TEXT */
+
+.hero h1{
+font-size:60px;
+color:#ffd700;
+text-shadow:0 0 20px rgba(255,215,0,0.7);
+}
+
+.hero p{
+margin-top:10px;
+color:#ddd;
+}
+
+/* PRODUCT GRID */
+
+.products{
+padding:80px 60px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+}
+
+/* CARD */
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+border-radius:20px;
+padding:30px;
+text-align:center;
+transition:0.4s;
+border:1px solid rgba(255,255,255,0.08);
+}
+
+.card:hover{
+transform:translateY(-15px) scale(1.03);
+box-shadow:0 20px 40px rgba(0,0,0,0.9);
+border:1px solid #ffd700;
+}
+
+.card img{
+width:150px;
+height:230px;
+object-fit:contain;
+margin-bottom:15px;
+transition:0.4s;
+}
+
+.card:hover img{
+transform:scale(1.1) rotate(-3deg);
+}
+
+.card h2{
+margin-bottom:8px;
+}
+
+.price{
+color:#ffd700;
+margin-bottom:12px;
+}
+
+/* BUTTON */
+
+button{
+padding:10px 25px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#ffd700,#ffae00);
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+box-shadow:0 0 15px rgba(255,215,0,0.7);
+}
+
+/* SPECIAL PRODUCT */
+
+.special{
+border:2px solid gold;
+background:linear-gradient(145deg,#2b2200,#14141f);
+}
+
+.special h2{
+color:#ffd700;
+}
+
+/* FOOTER */
+
+footer{
+background:#0c0c10;
+padding:40px;
+text-align:center;
+color:#aaa;
+}
+
+/* FLOATING WA */
+
+.wa{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+.wa:hover{
+transform:scale(1.1);
+}
+
+</style>
+
+</head>
+
+<body id="home">
+
+<nav>
+
+<h2>Luxury Bar</h2>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#whisky">Whisky</a></li>
+
+<li><a href="#premium">Premium</a></li>
+
+<li><a href="https://wa.me/6287756808208" target="_blank">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>Luxury Whisky Collection</h1>
+
+<p>Exclusive Imported Whisky & Cognac</p>
+
+</div>
+
+</section>
+
+<section id="whisky" class="products">
+
+<div class="card">
+
+<img src="Jack Daniel Honey.jpeg">
+
+<h2>Jack Daniel's Honey</h2>
+
+<p class="price">Rp 260.000</p>
+
+<a href="https://wa.me/6287756808208?text=Halo%20saya%20ingin%20memesan%20Jack%20Daniel%20Honey">
+<button>Order</button>
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="Jameson.jpeg">
+
+<h2>Jameson</h2>
+
+<p class="price">Rp 275.000</p>
+
+<a href="https://wa.me/6287756808208?text=Halo%20saya%20ingin%20memesan%20Jameson">
+<button>Order</button>
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="Singleton.jpeg">
+
+<h2>Singleton</h2>
+
+<p class="price">Rp 300.000</p>
+
+<a href="https://wa.me/6287756808208?text=Halo%20saya%20ingin%20memesan%20Singleton">
+<button>Order</button>
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="Jim Beam.jpeg">
+
+<h2>Jim Beam Bourbon</h2>
+
+<p class="price">Rp 250.000</p>
+
+<a href="https://wa.me/6287756808208?text=Halo%20saya%20ingin%20memesan%20Jim%20Beam">
+<button>Order</button>
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="Red Label.jpeg">
+
+<h2>Johnnie Walker Red Label</h2>
+
+<p class="price">Rp 280.000</p>
+
+<a href="https://wa.me/6287756808208?text=Halo%20saya%20ingin%20memesan%20Red%20Label">
+<button>Order</button>
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="Martell.jpeg">
+
+<h2>Martell VSOP</h2>
+
+<p class="price">Rp 310.000</p>
+
+<a href="https://wa.me/6287756808208?text=Halo%20saya%20ingin%20memesan%20Martell">
+<button>Order</button>
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="Glenfiddich.jpeg">
+
+<h2>Glenfiddich 12</h2>
+
+<p class="price">Rp 280.000</p>
+
+<a href="https://wa.me/6287756808208?text=Halo%20saya%20ingin%20memesan%20Glenfiddich%2012">
+<button>Order</button>
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="Chivas.jpeg">
+
+<h2>Chivas Regal</h2>
+
+<p class="price">Rp 280.000</p>
+
+<a href="https://wa.me/6287756808208?text=Halo%20saya%20ingin%20memesan%20Chivas">
+<button>Order</button>
+</a>
+
+</div>
+
+<div id="premium" class="card special">
+
+<img src="Glenfiddich Gran Reserva 21.jpeg">
+
+<h2>Glenfiddich Gran Reserva 21</h2>
+
+<p class="price">Rp xxx.xxx</p>
+
+<a href="https://wa.me/6287756808208?text=Halo%20saya%20ingin%20memesan%20Glenfiddich%2021">
+
+<button>Premium Order</button>
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Luxury Whisky Collection</p>
+
+</footer>
+
+<a class="wa" href="https://wa.me/6287756808208">WA</a>
+
+</body>
+</html>
